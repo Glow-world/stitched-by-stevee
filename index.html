@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stitched by Stevee — Handmade Crochet Plushies · High Point, NC</title>
+<meta name="description" content="Handmade crochet plushies, amigurumi and one-of-one keepsakes, stitched one at a time in High Point, North Carolina. Made to order — message for a quote.">
+<meta name="theme-color" content="#0B0710">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230B0710'/%3E%3Ccircle cx='32' cy='28' r='14' fill='none' stroke='%23C6A5FF' stroke-width='3'/%3E%3Ccircle cx='27' cy='26' r='2' fill='%23F7F1E8'/%3E%3Ccircle cx='37' cy='26' r='2' fill='%23F7F1E8'/%3E%3Cpath d='M28 33q4 3 8 0' stroke='%23F7F1E8' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3Crect x='14' y='48' width='36' height='3' fill='%237B3FE4'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Stitched by Stevee — Handmade Crochet Plushies">
+<meta property="og:description" content="Plushies, amigurumi and one-of-one keepsakes, stitched by hand in High Point, NC. Made to order.">
+<meta property="og:image" content="assets/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0B0710;
+  --ink-2:#140C1D;
+  --plum:#2A1038;
+  --purple:#7B3FE4;
+  --lav:#C6A5FF;
+  --cream:#F7F1E8;
+  --grey:#9A93A6;
+  --line:rgba(247,241,232,.14);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--ink);
+  color:var(--cream);
+  font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
+  line-height:1.65;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.display{font-family:'Fraunces',Georgia,serif;font-weight:400;letter-spacing:-.02em;line-height:.94}
+.serif{font-family:'Fraunces',Georgia,serif}
+
+/* grain */
+.grain{position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.05;mix-blend-mode:screen;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E");}
+
+/* ticker */
+.ticker{background:var(--lav);color:#1B0A28;font-size:10.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;overflow:hidden;white-space:nowrap;padding:8px 0}
+.ticker__row{display:inline-block;animation:slide 38s linear infinite}
+.ticker__row span{padding:0 16px}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* nav */
+header{position:sticky;top:0;z-index:50;background:rgba(11,7,16,.76);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:70px;gap:20px}
+.logo{display:flex;align-items:baseline;gap:11px}
+.logo b{font-family:'Fraunces',Georgia,serif;font-size:21px;font-weight:600;letter-spacing:-.01em;line-height:1}
+.logo i{font-style:normal;font-size:9px;letter-spacing:.26em;text-transform:uppercase;color:var(--grey)}
+.links{display:flex;gap:28px;font-size:11.5px;letter-spacing:.15em;text-transform:uppercase;font-weight:500}
+.links a{position:relative;padding:4px 0;color:#D8D0E4;transition:color .25s}
+.links a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--lav);transition:width .3s}
+.links a:hover{color:#fff}
+.links a:hover::after{width:100%}
+.nav-cta{font-size:10.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;border:1px solid rgba(247,241,232,.55);padding:11px 20px;transition:.25s;white-space:nowrap;border-radius:2px}
+.nav-cta:hover{background:var(--lav);border-color:var(--lav);color:#1B0A28}
+
+/* hero */
+.hero{position:relative;min-height:calc(100svh - 108px);display:flex;align-items:flex-end;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero__bg{position:absolute;inset:0;background:url('assets/hero.jpg') center 45%/cover no-repeat}
+.hero__bg::after{content:"";position:absolute;inset:0;background:
+  radial-gradient(55% 50% at 78% 22%, rgba(123,63,228,.30), transparent 70%),
+  radial-gradient(50% 45% at 12% 80%, rgba(198,165,255,.14), transparent 72%),
+  linear-gradient(180deg, rgba(11,7,16,.86) 0%, rgba(11,7,16,.34) 38%, rgba(11,7,16,.80) 74%, rgba(11,7,16,.97) 100%)}
+.hero__inner{position:relative;z-index:2;padding:clamp(52px,9vh,116px) 0 44px;width:100%}
+.eyebrow{display:inline-flex;align-items:center;gap:11px;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--lav);margin-bottom:20px}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--lav)}
+h1.hero__title{font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:clamp(48px,10.5vw,124px);line-height:.9;letter-spacing:-.03em}
+h1.hero__title em{font-style:italic;color:var(--lav)}
+.hero__tag{font-size:clamp(15.5px,1.9vw,20px);color:#E4DCF0;margin:22px 0 0;max-width:560px;line-height:1.55;font-weight:300}
+.hero__tag b{color:var(--cream);font-weight:500}
+.hero__actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:32px}
+.btn{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.17em;text-transform:uppercase;padding:16px 30px;border:1px solid rgba(247,241,232,.55);transition:.25s;border-radius:2px}
+.btn--fill{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+.btn--fill:hover{background:var(--lav);border-color:var(--lav);color:#1B0A28}
+.btn--ghost:hover{background:rgba(247,241,232,.1)}
+.hero__meta{display:flex;flex-wrap:wrap;gap:26px;margin-top:42px;padding-top:22px;border-top:1px solid var(--line);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--grey)}
+.hero__meta b{display:block;color:var(--cream);font-size:11.5px;letter-spacing:.13em;margin-top:5px;font-weight:500}
+
+/* marquee */
+.marquee{border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:18px 0;background:var(--ink-2)}
+.marquee__row{display:inline-block;animation:slide 46s linear infinite}
+.marquee__row span{font-family:'Fraunces',Georgia,serif;font-size:clamp(22px,3.6vw,40px);letter-spacing:-.01em;padding:0 22px;color:transparent;-webkit-text-stroke:1px rgba(247,241,232,.38)}
+.marquee__row span:nth-child(even){color:var(--cream);-webkit-text-stroke:0}
+.marquee__row em{font-style:normal;color:var(--lav);padding:0 20px;font-size:clamp(18px,2.6vw,28px)}
+
+/* sections */
+section{position:relative}
+.pad{padding:clamp(60px,9vw,110px) 0}
+.kicker{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--lav);margin-bottom:16px}
+h2{font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:clamp(30px,5.2vw,60px);line-height:1;letter-spacing:-.025em}
+h2 em{font-style:italic;color:var(--lav)}
+.lead{font-size:clamp(15px,1.5vw,17.5px);color:#BDB4CB;max-width:620px;margin-top:20px;font-weight:300}
+.lead b{color:var(--cream);font-weight:500}
+
+/* craft */
+.craft{border-bottom:1px solid var(--line)}
+.craft__grid{display:grid;grid-template-columns:1fr 1.02fr;gap:clamp(30px,5.5vw,76px);align-items:center}
+.craft__art{position:relative;overflow:hidden;border-radius:3px}
+.craft__art img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5}
+.craft__art::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 80px rgba(11,7,16,.55);pointer-events:none}
+.craft__sig{display:flex;align-items:center;gap:14px;margin-top:28px;padding-top:22px;border-top:1px solid var(--line)}
+.craft__sig .mono{width:42px;height:42px;border-radius:50%;background:linear-gradient(140deg,var(--purple),#3C1B5C);display:grid;place-items:center;font-family:'Fraunces',Georgia,serif;font-size:16px;color:var(--cream);flex:none}
+.craft__sig b{display:block;font-size:12.5px;letter-spacing:.06em}
+.craft__sig small{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--grey)}
+
+/* makes */
+.makes{background:var(--ink-2);border-bottom:1px solid var(--line)}
+.makes__head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(26px,4vw,46px)}
+.makes__head .lead{margin-top:14px}
+.badge{font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;border:1px solid var(--line);padding:9px 15px;color:var(--grey);white-space:nowrap}
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:clamp(14px,2vw,22px)}
+.make{border:1px solid var(--line);padding:26px 24px 28px;background:linear-gradient(170deg,rgba(123,63,228,.10),rgba(123,63,228,0) 62%);transition:border-color .3s,transform .4s}
+.make:hover{border-color:rgba(198,165,255,.5);transform:translateY(-4px)}
+.make__num{font-family:'Fraunces',Georgia,serif;font-size:13px;color:var(--lav);letter-spacing:.12em;margin-bottom:16px}
+.make h3{font-family:'Fraunces',Georgia,serif;font-size:20px;font-weight:500;letter-spacing:-.01em;margin-bottom:9px;line-height:1.2}
+.make p{font-size:13.5px;color:#AFA6BD;font-weight:300}
+.make__from{margin-top:16px;font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--lav)}
+
+/* gallery */
+.gallery{border-bottom:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(10px,1.6vw,18px);margin-top:clamp(26px,4vw,44px)}
+.shot{position:relative;overflow:hidden;border-radius:3px;background:#000}
+.shot img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.shot:hover img{transform:scale(1.05)}
+.shot figcaption{position:absolute;left:0;right:0;bottom:0;padding:14px 15px 15px;font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;color:#EFE8F7;background:linear-gradient(180deg,transparent,rgba(11,7,16,.86))}
+.shot:nth-child(1){grid-row:span 2}
+.shot:nth-child(1) img{aspect-ratio:3/4.2}
+@media(min-width:901px){
+  .gal{grid-template-columns:1.15fr 1fr 1fr}
+  .shot:nth-child(1){grid-row:span 2}
+  .shot:nth-child(1) img{aspect-ratio:auto;height:100%}
+  .shot:nth-child(2),.shot:nth-child(3),.shot:nth-child(4){}
+}
+.gallery__note{margin-top:22px;font-size:11.5px;letter-spacing:.06em;color:var(--grey)}
+
+/* order / pricing */
+.order{background:var(--plum);border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+.order::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 60% at 80% 10%,rgba(198,165,255,.16),transparent 70%);pointer-events:none}
+.order__grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,5.5vw,72px);align-items:start}
+.order .kicker{color:var(--lav)}
+.order p{color:#D9CFE7;font-weight:300;font-size:clamp(14.5px,1.5vw,17px)}
+.order p + p{margin-top:14px}
+.tiers{margin-top:26px;border-top:1px solid rgba(247,241,232,.16)}
+.tier{display:flex;justify-content:space-between;gap:18px;padding:16px 0;border-bottom:1px solid rgba(247,241,232,.16);align-items:baseline}
+.tier b{font-family:'Fraunces',Georgia,serif;font-size:16px;font-weight:500;letter-spacing:.01em}
+.tier span{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--lav);white-space:nowrap}
+.tier small{display:block;font-size:12.5px;color:#B9AEC8;font-weight:300;margin-top:3px;letter-spacing:0;text-transform:none}
+.quote-card{border:1px solid rgba(247,241,232,.22);padding:clamp(22px,3vw,32px);background:rgba(11,7,16,.42);border-radius:3px}
+.quote-card h3{font-family:'Fraunces',Georgia,serif;font-size:22px;font-weight:500;margin-bottom:10px;line-height:1.2}
+.quote-card p{font-size:14px;color:#CEC3DC;font-weight:300}
+.steps{list-style:none;margin:20px 0 0}
+.steps li{display:grid;grid-template-columns:26px 1fr;gap:12px;padding:12px 0;border-top:1px solid rgba(247,241,232,.13);font-size:13.5px;color:#E1D8EC;font-weight:300}
+.steps li b{font-family:'Fraunces',Georgia,serif;color:var(--lav);font-weight:500;font-size:13px}
+.quote-card .btn{width:100%;text-align:center;margin-top:22px}
+
+/* care */
+.care{background:var(--cream);color:#150C1F;border-bottom:1px solid rgba(0,0,0,.1)}
+.care .kicker{color:#6A3FA0}
+.care h2{color:#150C1F}
+.care h2 em{color:#7B3FE4}
+.care .lead{color:#4A4055}
+.care__grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:clamp(18px,3vw,34px);margin-top:clamp(28px,4vw,46px)}
+.care__item{border-top:1px solid rgba(21,12,31,.22);padding-top:18px}
+.care__item h3{font-family:'Fraunces',Georgia,serif;font-size:17.5px;font-weight:600;margin-bottom:8px}
+.care__item p{font-size:13.5px;color:#4A4055;font-weight:300}
+
+/* cta */
+.cta{background:var(--ink);text-align:center;border-bottom:1px solid var(--line)}
+.cta h2{font-size:clamp(32px,6vw,68px)}
+.cta p{color:#BDB4CB;max-width:520px;margin:18px auto 0;font-size:clamp(14.5px,1.6vw,17px);font-weight:300}
+.cta__actions{display:flex;justify-content:center;gap:13px;flex-wrap:wrap;margin-top:32px}
+.cta__note{margin-top:24px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#7C7387}
+
+/* footer */
+footer{background:var(--ink-2);border-top:1px solid var(--line);padding:44px 0 30px}
+.foot__grid{display:flex;justify-content:space-between;gap:26px;flex-wrap:wrap;align-items:flex-start}
+.foot__logo{font-family:'Fraunces',Georgia,serif;font-size:clamp(26px,4vw,40px);line-height:1;letter-spacing:-.02em}
+.foot__logo small{display:block;font-family:'Inter',sans-serif;font-size:9.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--grey);margin-top:12px;font-weight:500}
+.foot__links{display:flex;gap:40px;flex-wrap:wrap;font-size:10.5px;letter-spacing:.17em;text-transform:uppercase;color:#AFA6BD}
+.foot__links a:hover{color:var(--lav)}
+.foot__col b{display:block;font-size:9px;letter-spacing:.24em;color:var(--grey);margin-bottom:12px;font-weight:600}
+.foot__col div + div{margin-top:8px}
+.foot__base{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:9.5px;letter-spacing:.17em;text-transform:uppercase;color:#6E6579}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+section[id],#top{scroll-margin-top:86px}
+
+/* mobile nav strip */
+.mnav{display:none}
+@media(max-width:900px){
+  .mnav{display:block;border-top:1px solid var(--line);background:rgba(11,7,16,.95)}
+  .mnav .wrap{display:flex;align-items:center;gap:22px;height:44px;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .mnav .wrap::-webkit-scrollbar{display:none}
+  .mnav a{font-size:10px;letter-spacing:.17em;text-transform:uppercase;color:#D8D0E4;white-space:nowrap;font-weight:600;padding:2px 0}
+  .mnav a:first-child{color:var(--lav)}
+  .mnav a:last-child{margin-right:24px}
+  .craft__grid,.order__grid{grid-template-columns:1fr}
+  .links{display:none}
+  .hero{min-height:auto}
+  .hero__inner{padding-top:clamp(84px,17vh,130px)}
+  .hero__meta{gap:16px 22px;font-size:9px}
+  .gal{grid-template-columns:repeat(2,1fr)}
+  .shot:nth-child(1){grid-row:span 1}
+  .shot img{aspect-ratio:3/4}
+}
+@media(max-width:520px){
+  .gal{grid-template-columns:1fr}
+  .shot img{aspect-ratio:4/5}
+}
+@media(prefers-reduced-motion:reduce){
+  .ticker__row,.marquee__row{animation:none}
+  .rv{opacity:1;transform:none;transition:none}
+}
+</style>
+<noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<div class="ticker"><div class="ticker__row">
+  <span>Handmade in High Point, NC</span><span>·</span><span>One at a time, never mass made</span><span>·</span><span>Made to order</span><span>·</span><span>Custom pieces welcome</span><span>·</span>
+  <span>Handmade in High Point, NC</span><span>·</span><span>One at a time, never mass made</span><span>·</span><span>Made to order</span><span>·</span><span>Custom pieces welcome</span><span>·</span>
+</div></div>
+
+<header>
+  <nav class="wrap">
+    <a class="logo" href="#top"><b>Stitched by Stevee</b><i>High Point, NC</i></a>
+    <div class="links">
+      <a href="#craft">The Craft</a>
+      <a href="#makes">What I Make</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#order">Made To Order</a>
+    </div>
+    <a class="nav-cta" href="https://instagram.com/stitchedbysteeve" target="_blank" rel="noopener">Message To Order</a>
+  </nav>
+  <div class="mnav" aria-label="Sections">
+    <div class="wrap">
+      <a href="#craft">The Craft</a>
+      <a href="#makes">What I Make</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#order">Made To Order</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero__bg" aria-hidden="true"></div>
+  <div class="hero__inner">
+    <div class="wrap">
+      <div class="eyebrow">Crochet · Amigurumi · Keepsakes</div>
+      <h1 class="hero__title">Stitched<br>by <em>Stevee</em></h1>
+      <p class="hero__tag"><b>Soft, silly, one-of-one plushies made by hand</b> — no factory, no shortcuts. Just yarn, a hook, and a lot of patience.</p>
+      <div class="hero__actions">
+        <a class="btn btn--fill" href="#gallery">See The Makes</a>
+        <a class="btn btn--ghost" href="#order">Order A Custom</a>
+      </div>
+      <div class="hero__meta">
+        <div>Made In <b>High Point, NC</b></div>
+        <div>Method <b>Hand Crocheted</b></div>
+        <div>Materials <b>Soft Yarn &amp; Safety Eyes</b></div>
+        <div>Orders <b>Made To Order</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__row">
+    <span>Plushies</span><em>·</em><span>Keychains</span><em>·</em><span>Baby Gifts</span><em>·</em><span>Custom</span><em>·</em>
+    <span>Plushies</span><em>·</em><span>Keychains</span><em>·</em><span>Baby Gifts</span><em>·</em><span>Custom</span><em>·</em>
+  </div>
+</div>
+
+<!-- THE CRAFT -->
+<section class="pad craft" id="craft">
+  <div class="wrap craft__grid">
+    <div class="rv">
+      <div class="kicker">The Craft</div>
+      <h2>Every plushie starts as <em>one long piece of yarn.</em></h2>
+      <p class="lead">I'm Stevee. I crochet every piece myself, stitch by stitch, in my studio here in High Point. Nothing gets ordered from a warehouse and resold — when you hold one of these, someone actually sat down and made it for you.</p>
+      <p class="lead">That's the whole point. A plushie that matches a nursery. A bear that looks like your dog. A keychain with your best friend's initials. Small things, made with care, that you keep way longer than you'd expect.</p>
+      <div class="craft__sig">
+        <div class="mono">S</div>
+        <div>
+          <b>Stevee K.</b>
+          <small>Owner &amp; Maker</small>
+        </div>
+      </div>
+    </div>
+    <div class="craft__art rv">
+      <img src="assets/hands.jpg" alt="Hands crocheting a small plushie with purple yarn" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- WHAT I MAKE -->
+<section class="pad makes" id="makes">
+  <div class="wrap">
+    <div class="makes__head">
+      <div class="rv">
+        <div class="kicker">What I Make</div>
+        <h2>Pick a shape. <em>I'll bring it to life.</em></h2>
+        <p class="lead">Everything below is made to order, in whatever colors you want.</p>
+      </div>
+      <div class="badge rv">Made To Order · No Two Alike</div>
+    </div>
+    <div class="grid4">
+      <div class="make rv">
+        <div class="make__num">01</div>
+        <h3>Plushies &amp; Amigurumi</h3>
+        <p>Bears, bunnies, octopuses, dinosaurs, whatever you can dream up — soft, squishable, and built to be carried around.</p>
+        <div class="make__from">Mini to Jumbo</div>
+      </div>
+      <div class="make rv">
+        <div class="make__num">02</div>
+        <h3>Keychains &amp; Charms</h3>
+        <p>Pocket-sized versions of the big ones. Perfect little gift, perfect little price. Great for bags, keys, and stockings.</p>
+        <div class="make__from">Small Batch</div>
+      </div>
+      <div class="make rv">
+        <div class="make__num">03</div>
+        <h3>Baby &amp; Nursery Gifts</h3>
+        <p>Soft, safe, gift-wrapped plushies for showers and new arrivals — color-matched to the nursery if you want.</p>
+        <div class="make__from">Gift Ready</div>
+      </div>
+      <div class="make rv">
+        <div class="make__num">04</div>
+        <h3>Custom &amp; One-Of-One</h3>
+        <p>Send a photo, a character, a color scheme, or an idea. I'll design it with you and make exactly one of it.</p>
+        <div class="make__from">Your Idea</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="pad gallery" id="gallery">
+  <div class="wrap">
+    <div class="rv">
+      <div class="kicker">Gallery</div>
+      <h2>Recent work</h2>
+      <p class="lead">A peek at what's come off the hook lately.</p>
+    </div>
+    <div class="gal">
+      <figure class="shot rv"><img src="assets/bunny.jpg" alt="Handmade crochet bunny plushie in lavender and cream yarn" loading="lazy"><figcaption>The Bunny · Lavender</figcaption></figure>
+      <figure class="shot rv"><img src="assets/octopus.jpg" alt="Handmade crochet octopus plushie in purple yarn" loading="lazy"><figcaption>The Octopus · Plum</figcaption></figure>
+      <figure class="shot rv"><img src="assets/teddy.jpg" alt="Handmade crochet teddy bear plushie with purple ribbon" loading="lazy"><figcaption>The Bear · Cream &amp; Mauve</figcaption></figure>
+      <figure class="shot rv"><img src="assets/keychains.jpg" alt="Tiny handmade crochet keychain plushies" loading="lazy"><figcaption>Minis · Keychain Set</figcaption></figure>
+    </div>
+    <p class="gallery__note">Every piece is made to order — colors and details are yours to choose.</p>
+  </div>
+</section>
+
+<!-- MADE TO ORDER -->
+<section class="pad order" id="order">
+  <div class="wrap order__grid">
+    <div class="rv">
+      <div class="kicker">Made To Order</div>
+      <h2>Priced by <em>size, yarn, and detail.</em></h2>
+      <p style="margin-top:20px">Because every piece is made by hand and made for you, there's no flat price list. Tell me what you want and I'll quote it the same day.</p>
+      <div class="tiers">
+        <div class="tier">
+          <div><b>Mini</b><small>Keychains, charms, palm-sized pieces</small></div>
+          <span>Quote</span>
+        </div>
+        <div class="tier">
+          <div><b>Classic</b><small>The standard plushie — shelf and cuddle size</small></div>
+          <span>Quote</span>
+        </div>
+        <div class="tier">
+          <div><b>Jumbo</b><small>Oversized statement plushies and custom characters</small></div>
+          <span>Quote</span>
+        </div>
+      </div>
+    </div>
+    <div class="quote-card rv">
+      <h3>How ordering works</h3>
+      <p>Simple, no forms, no checkout maze.</p>
+      <ul class="steps">
+        <li><b>01</b><div>Send a message with what you're picturing — or a photo if you have one.</div></li>
+        <li><b>02</b><div>I confirm the size, colors, and your quote.</div></li>
+        <li><b>03</b><div>I make it. Most pieces take a few days to a couple of weeks.</div></li>
+        <li><b>04</b><div>Pickup in High Point, or I'll ship it to you.</div></li>
+      </ul>
+      <a class="btn btn--fill" href="https://instagram.com/stitchedbysteeve" target="_blank" rel="noopener">Message To Order</a>
+    </div>
+  </div>
+</section>
+
+<!-- CARE -->
+<section class="pad care">
+  <div class="wrap">
+    <div class="rv">
+      <div class="kicker">Keep It Soft</div>
+      <h2>Handmade means <em>handle with a little love.</em></h2>
+      <p class="lead">A few small things and your plushie stays looking new for years.</p>
+    </div>
+    <div class="care__grid">
+      <div class="care__item rv">
+        <h3>Spot clean, don't soak</h3>
+        <p>Dab with a damp cloth and mild soap. Skip the washing machine — it'll wreck the shape.</p>
+      </div>
+      <div class="care__item rv">
+        <h3>Air dry, always</h3>
+        <p>No dryer, no radiator. Lay it flat somewhere with airflow and let it dry on its own.</p>
+      </div>
+      <div class="care__item rv">
+        <h3>Keep it out of reach</h3>
+        <p>Safety eyes are secure, but for babies under 3 keep plushies supervised and away from rough play.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="pad cta" id="contact">
+  <div class="wrap">
+    <div class="rv">
+      <div class="kicker">Let's Make Something</div>
+      <h2>Want one <em>made for you?</em></h2>
+      <p>Tell me the idea and I'll tell you what it takes. Custom orders, gifts, and collabs all welcome.</p>
+      <div class="cta__actions">
+        <a class="btn btn--fill" href="https://instagram.com/stitchedbysteeve" target="_blank" rel="noopener">DM On Instagram</a>
+        <a class="btn btn--ghost" href="#order">See How Ordering Works</a>
+      </div>
+      <p class="cta__note">High Point, North Carolina · Pickup &amp; shipping available</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot__grid">
+      <div class="foot__logo">
+        Stitched by Stevee
+        <small>Handmade Crochet · High Point, NC</small>
+      </div>
+      <div class="foot__links">
+        <div class="foot__col">
+          <b>Explore</b>
+          <div><a href="#craft">The Craft</a></div>
+          <div><a href="#makes">What I Make</a></div>
+          <div><a href="#gallery">Gallery</a></div>
+        </div>
+        <div class="foot__col">
+          <b>Order</b>
+          <div><a href="#order">Made To Order</a></div>
+          <div><a href="https://instagram.com/stitchedbysteeve" target="_blank" rel="noopener">Instagram</a></div>
+        </div>
+        <div class="foot__col">
+          <b>Find Me</b>
+          <div>High Point, NC</div>
+          <div>Pickup &amp; shipping</div>
+        </div>
+      </div>
+    </div>
+    <div class="foot__base">
+      <span>© 2026 Stitched by Stevee · All rights reserved</span>
+      <span>Made by hand, one at a time</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var els = document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}
+    });
+  },{rootMargin:'0px 0px -8% 0px',threshold:.08});
+  els.forEach(function(e,i){e.style.transitionDelay=(Math.min(i,6)*40)+'ms';io.observe(e);});
+})();
+</script>
+</body>
+</html>
